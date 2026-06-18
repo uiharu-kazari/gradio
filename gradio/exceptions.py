@@ -17,7 +17,7 @@ class InvalidComponentError(ValueError):
 
 
 class ModelNotFoundError(Exception):
-    """Raised when the provided model doesn't exists or is not found by the provided api url."""
+    """Raised when the provided model doesn't exist or is not found by the provided api url."""
 
     pass
 

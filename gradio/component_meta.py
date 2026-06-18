@@ -214,7 +214,7 @@ class ComponentMeta(ABCMeta):
         events = attrs.get("EVENTS", [])
         if not all(isinstance(e, (str, EventListener)) for e in events):
             raise ComponentDefinitionError(
-                f"All events for {name} must either be an string or an instance "
+                f"All events for {name} must either be a string or an instance "
                 "of EventListener."
             )
         new_events = []

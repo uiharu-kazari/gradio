@@ -1300,7 +1300,7 @@ def set_static_paths(paths: str | Path | list[str | Path]) -> None:
     """
     Set the static paths to be served by the gradio app.
 
-    Static files are are served directly from the file system instead of being copied. They are served to users with The Content-Disposition HTTP header set to "inline"
+    Static files are served directly from the file system instead of being copied. They are served to users with The Content-Disposition HTTP header set to "inline"
     when sending these files to users. This indicates that the file should be displayed directly in the browser window if possible.
     This function is useful when you want to serve files that you know will not be modified during the lifetime of the gradio app (like files used in gr.Examples).
     By setting static paths, your app will launch faster and it will consume less disk space.
@@ -1342,7 +1342,7 @@ def is_static_file(file_path: Any):
 
 def _is_static_file(file_path: Any, static_files: list[Path]) -> bool:
     """
-    Returns True if the file is a static file (i.e. is is in the static files list).
+    Returns True if the file is a static file (i.e. is in the static files list).
     """
     if not isinstance(file_path, (str, Path, FileData)):
         return False
